@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T11:46:02Z",
+ "mode": "full",
+ "fates": {
+  "chl-s3": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {
+  "chl-s3": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "chl-s3": "chl-s3:7d:2026-12-09T14:31:49Z_2026-12-09T14:45:11Z"
+ }
+}
