@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T04:31:49Z",
+ "mode": "full",
+ "fates": {
+  "chl-s3": "held"
+ },
+ "reasons": {
+  "chl-s3": "step color timed out after 45 min"
+ },
+ "built": {
+  "chl-tiles": false
+ },
+ "withheld": {
+  "chl-s3": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [
+  "chl-s3 (205.3 h, held)"
+ ],
+ "tile_keys": {
+  "chl-s3": "chl-s3:7d:2026-12-17T15:13:21Z_2026-12-16T14:57:52Z"
+ }
+}

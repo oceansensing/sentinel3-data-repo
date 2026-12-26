@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "product": "chl-s3",
+ "title": "Sentinel-3 OLCI chlorophyll-a, 7-day composite",
+ "fate": "held",
+ "reason": "step color timed out after 45 min",
+ "checked": "2026-12-19T19:45:53Z",
+ "began": null,
+ "updated": "2026-12-19T03:58:55Z",
+ "hour": "2026-12-17T15:13:21Z",
+ "modelRun": null,
+ "source": "NOAA CoastWatch, Copernicus Sentinel-3 OLCI",
+ "hours": [
+  "2026-12-17T15:13:21Z"
+ ],
+ "files": {
+  "chl-s3.json": {
+   "bytes": 615844,
+   "sha256": "295373c680da8fb91b85243d03abe7a345abcb0a77889685fa9bbf80cce13df6"
+  },
+  "chlage-s3.json": {
+   "bytes": 582553,
+   "sha256": "f88187a930c785a11de91c88874a2f951ae0f4a0272547d869b541950022f672"
+  }
+ },
+ "tiles": {
+  "tiles-chl-s3": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
