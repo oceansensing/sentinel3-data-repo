@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T11:47:28Z",
+ "mode": "full",
+ "fates": {
+  "chl-s3": "held"
+ },
+ "reasons": {
+  "chl-s3": "step color: upstream failed \u2014 ! CoastWatch ERDDAP failed after 4 tries: HTTP 503: Unknown Reason"
+ },
+ "built": {
+  "chl-tiles": false
+ },
+ "withheld": {
+  "chl-s3": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "chl-s3": "chl-s3:7d:2026-12-31T14:58:45Z_2026-12-30T14:47:47Z"
+ }
+}

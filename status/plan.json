@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T11:46:26Z",
+ "mode": "full",
+ "products": {
+  "chl-s3": {
+   "tile_key": "",
+   "held_key": "chl-s3:7d:2026-12-31T14:58:45Z_2026-12-30T14:47:47Z"
+  }
+ }
+}

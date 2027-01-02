@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "product": "chl-s3",
+ "title": "Sentinel-3 OLCI chlorophyll-a, 7-day composite",
+ "fate": "held",
+ "reason": "step color: upstream failed \u2014 ! CoastWatch ERDDAP failed after 4 tries: HTTP 503: Unknown Reason",
+ "checked": "2027-01-02T03:51:11Z",
+ "began": "2027-01-02T03:46:37Z",
+ "updated": "2027-01-02T03:51:11Z",
+ "hour": "2026-12-31T14:58:45Z",
+ "modelRun": null,
+ "source": "NOAA CoastWatch, Copernicus Sentinel-3 OLCI",
+ "hours": [
+  "2026-12-31T14:58:45Z"
+ ],
+ "files": {
+  "chl-s3.json": {
+   "bytes": 617726,
+   "sha256": "35e2a262b90b4bc25a5199d160a1369854a4b3a8377677b512a9c0f019da3740"
+  },
+  "chlage-s3.json": {
+   "bytes": 607655,
+   "sha256": "7c5481a42e6b7a8ae80f3e0256da35a6c4b961d9c647706570a16be1bcae6039"
+  }
+ },
+ "tiles": {
+  "tiles-chl-s3": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
